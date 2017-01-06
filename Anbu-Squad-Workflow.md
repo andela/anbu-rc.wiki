@@ -8,7 +8,7 @@ At this point, your will only be having one branch (master), create a new branch
 All your work should done on the develop branch.
 
 #### Commit messages
-see https://github.com/andela/anbu-cfh/wiki/Commit-Message-Convention
+see https://github.com/andela/anbu-rc/wiki/Commit-Message-Convention
 
 see commit id at chore in pivotal tracker
 
@@ -16,10 +16,10 @@ see commit id at chore in pivotal tracker
 When ready for review, push your latest develop branch code to Github.
 On Github, create a Pull Request as specified here.
 
-https://github.com/andela/anbu-cfh/wiki/Pull-Request-Naming-and-Description-Convention
+https://github.com/andela/anbu-rc/wiki/Pull-Request-Naming-and-Description-Convention
 
 #### Description: see link below
-https://github.com/andela/anbu-cfh/wiki/Pull-Request-Naming-and-Description-Convention
+https://github.com/andela/anbu-rc/wiki/Pull-Request-Naming-and-Description-Convention
 
 This will make it easy for the reviewer to comment through your code at one glance as opposed to moving in between your commits.
 
